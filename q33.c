@@ -1,0 +1,21 @@
+#include<cs50.h>
+#include<stdio.h>
+
+int main(void)
+{
+    float temperature = get_float("temprature: ");
+
+    if(temperature < 20)
+    {
+        printf("Cold.\n");
+    }
+    else if(temperature >= 20 && temperature <= 30)
+    {
+        printf("Warm.\n");
+    }
+    else
+    {
+        printf("Hot.\n");
+    }
+    return 0;
+}

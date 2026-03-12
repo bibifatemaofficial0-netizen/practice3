@@ -1,0 +1,11 @@
+#include<cs50.h>
+#include<stdio.h>
+
+int main(void){
+
+        for(int i=1;i<=19;i=i+2)
+       {
+        printf("%i is odd\n",i);
+       }
+        return 0;
+}
